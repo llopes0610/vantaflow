@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ring: 37 99 235;
+}
+
+/* ===========================
+   Base Layout
+=========================== */
+
+html,
+body {
+  height: 100%;
+}
+
+/* Scroll premium + âncoras não ficam escondidas na navbar */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===========================
+   Body Premium Background
+=========================== */
+
+body {
+  /* Fundo elegante (não branco chapado) */
+  background: linear-gradient(180deg, #f9fafc 0%, #eef3ff 100%);
+  color: rgb(15 23 42); /* slate-900 */
+
+  font-synthesis-weight: none;
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Evita “bounce” estranho no mobile */
+  overscroll-behavior: none;
+}
+
+/* Textura sutil (premium SaaS vibe) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+
+  opacity: 0.06;
+  background-image: radial-gradient(
+    rgba(15, 23, 42, 0.25) 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+}
+
+/* ===========================
+   Selection Highlight
+=========================== */
+
+::selection {
+  background: rgba(37, 99, 235, 0.18);
+}
+
+/* ===========================
+   Tap + Buttons Mobile Fix
+=========================== */
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Melhor consistência em botões e inputs */
+button,
+a,
+input,
+textarea {
+  outline: none;
+}
+
+/* Focus ring premium */
+:focus-visible {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.35);
+  border-radius: 12px;
+}
+
+/* ===========================
+   Smooth Media Rendering
+=========================== */
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===========================
+   Optional: Better Typography
+=========================== */
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: -0.02em;
+}
