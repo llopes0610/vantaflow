@@ -94,7 +94,7 @@ export default function Offer() {
                       ✓
                     </span>
                     <div>
-                      <b>Garantia de 7 dias</b> (recomendado). Você pode ajustar conforme sua política.
+                      <b>Garantia de 7 dias</b> Você pode solicitar o cancelamento caso não goste.
                     </div>
                   </div>
                 </div>

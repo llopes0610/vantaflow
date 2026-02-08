@@ -13,7 +13,7 @@ export default function Privacidade() {
 
         <div className="prose prose-slate mt-8 max-w-none">
           <p>
-            Esta Política de Privacidade descreve como a <b>[NOME DA EMPRESA / PROJETO]</b> (“nós”) coleta, usa e
+            Esta Política de Privacidade descreve como a <b>VANTAFLOW SUITE LTDA</b> (“nós”) coleta, usa e
             protege dados pessoais quando você acessa o site e/ou utiliza nossos serviços relacionados ao
             <b> VantaFlow Suite</b> e ao <b>Partner Program</b>.
           </p>
@@ -92,9 +92,9 @@ export default function Privacidade() {
           <p>
             Para solicitações sobre privacidade, fale conosco:
             <br />
-            <b>E-mail:</b> [SEU EMAIL]
+            <b>E-mail:</b> contato@vantaflow.com.br
             <br />
-            <b>WhatsApp:</b> [SEU WHATSAPP]
+            <b>WhatsApp:</b> +5511987079347
           </p>
 
           <h2>10. Alterações desta política</h2>

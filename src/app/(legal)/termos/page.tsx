@@ -14,7 +14,7 @@ export default function Termos() {
         <div className="prose prose-slate mt-8 max-w-none">
           <p>
             Estes Termos regem o acesso e uso do site e dos conteúdos/serviços relacionados ao <b>VantaFlow Suite</b>
-            e ao <b>Partner Program</b>, operados por <b>[NOME DA EMPRESA / PROJETO]</b> (“nós”). Ao acessar ou usar,
+            e ao <b>Partner Program</b>, operados por <b>VANTAFLOW SUITE LTDA</b> (“nós”). Ao acessar ou usar,
             você concorda com estes Termos.
           </p>
 
@@ -104,14 +104,14 @@ export default function Termos() {
           <p>
             Dúvidas sobre estes Termos:
             <br />
-            <b>E-mail:</b> [SEU EMAIL]
+            <b>E-mail:</b> contato@vantaflow.com.br
             <br />
-            <b>WhatsApp:</b> [SEU WHATSAPP]
+            <b>WhatsApp:</b> +5511987079347
           </p>
 
           <h2>14. Foro e legislação</h2>
           <p>
-            Estes Termos são regidos pelas leis brasileiras. Fica eleito o foro da comarca de <b>[SUA CIDADE/UF]</b>,
+            Estes Termos são regidos pelas leis brasileiras. Fica eleito o foro da comarca de <b>São Paulo - SP</b>,
             salvo disposições legais em contrário.
           </p>
         </div>

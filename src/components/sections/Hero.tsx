@@ -1,11 +1,34 @@
 import Container from "../Container";
 import Button from "../Button";
-import FeatureCard from "../FeatureCard";
+
+function StatPill({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 backdrop-blur-xl">
+      <div className="text-[11px] font-semibold text-white/70">{label}</div>
+      <div className="mt-1 text-sm font-semibold text-white">{value}</div>
+    </div>
+  );
+}
+
+function MiniCard({
+  title,
+  desc,
+}: {
+  title: string;
+  desc: string;
+}) {
+  return (
+    <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.06] p-4 shadow-[0_20px_55px_-45px_rgba(0,0,0,0.85)] backdrop-blur-xl">
+      <div className="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-white/10 blur-2xl" />
+      <div className="text-sm font-semibold text-white">{title}</div>
+      <div className="mt-1 text-sm text-white/75">{desc}</div>
+    </div>
+  );
+}
 
 export default function Hero() {
   const checkout = process.env.NEXT_PUBLIC_CHECKOUT_URL || "#oferta";
   const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_URL || "#";
-  const video = process.env.NEXT_PUBLIC_VIDEO_URL || "";
 
   return (
     <section className="relative isolate overflow-hidden bg-[#060B1A] text-white">
@@ -87,45 +110,49 @@ export default function Hero() {
             </p>
           </div>
 
-          {/* vídeo + cards (sem expor “só 2 módulos”) */}
+          {/* product preview (sem vídeo) */}
           <div className="relative">
             <div className="rounded-3xl border border-white/10 bg-white/[0.06] p-3 shadow-[0_30px_80px_-60px_rgba(0,0,0,0.9)] backdrop-blur-xl">
-              <div className="aspect-video overflow-hidden rounded-2xl border border-white/10 bg-black/40">
-                {video ? (
-                  <iframe
-                    className="h-full w-full"
-                    src={video}
-                    title="VantaFlow — Apresentação"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                  />
-                ) : (
-                  <div className="grid h-full w-full place-items-center text-white/70">
-                    Configure NEXT_PUBLIC_VIDEO_URL no .env.local
-                  </div>
-                )}
+              {/* topo do “app” */}
+              <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3">
+                <div className="flex items-center gap-2">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400/90" />
+                  <span className="text-sm font-semibold text-white/90">
+                    Painel do Parceiro
+                  </span>
+                </div>
+                <span className="text-xs text-white/60">visão geral</span>
               </div>
 
-              <div className="mt-4 grid gap-3 md:grid-cols-2">
-                <FeatureCard
-                  title="Painel do Parceiro"
-                  description="Links, clientes, organização e visão do seu crescimento."
+              {/* “conteúdo” do app */}
+              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                <MiniCard
+                  title="Links & Demonstração"
+                  desc="Tenha um link pronto para apresentar a solução e fechar no WhatsApp."
                 />
-                <FeatureCard
+                <MiniCard
+                  title="Clientes & Gestão"
+                  desc="Organize clientes, status e próximos passos da venda em um só lugar."
+                />
+                <MiniCard
                   title="Kit de Vendas"
-                  description="Scripts, artes e abordagem pronta para fechar no WhatsApp."
+                  desc="Scripts, artes e abordagem para você vender de forma simples."
                 />
-                <FeatureCard
-                  title="Sistemas em Evolução"
-                  description="A suíte cresce com novos módulos liberados ao longo do tempo."
+                <MiniCard
+                  title="Suíte em Evolução"
+                  desc="Novos módulos são adicionados ao longo do tempo para ampliar suas vendas."
                 />
-                <FeatureCard
-                  title="Revenda Ilimitada"
-                  description="Você define preço, pacote e posicionamento no seu bairro."
-                />
+              </div>
+
+              {/* stats */}
+              <div className="mt-4 grid gap-3 sm:grid-cols-3">
+                <StatPill label="Modelo" value="Revenda local" />
+                <StatPill label="Licença" value="Vitalícia" />
+                <StatPill label="Revenda" value="Ilimitada" />
               </div>
             </div>
 
+            {/* glow lateral */}
             <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-blue-500/20 blur-3xl" />
           </div>
         </div>
